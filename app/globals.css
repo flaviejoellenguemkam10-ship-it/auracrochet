@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+body {
+  background: #fff7f3;
+  color: #3b2a2f;
+  font-family: var(--font-body), Arial, sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title), Georgia, serif;
+}
+
+/* Champs de formulaire plus jolis (partout, sans modifier chaque page) */
+input:not([type="file"]),
+textarea,
+select {
+  background: #ffffff;
+  color: #3b2a2f;
+  border: 1px solid #f3c9d9 !important;
+  border-radius: 0.75rem !important;
+  padding: 0.7rem 0.9rem !important;
+  outline: none;
+}
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #db2777 !important;
+  box-shadow: 0 0 0 3px rgba(219, 39, 119, 0.15);
+}
+
+/* Boutons roses */
+button.bg-pink-600,
+a.bg-pink-600 {
+  background: #db2777;
+  border-radius: 0.75rem;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+button.bg-pink-600:hover,
+a.bg-pink-600:hover {
+  background: #be185d;
+}
+
+/* Les formulaires de connexion et d'ajout deviennent des cartes */
+body > form {
+  background: #ffffff;
+  border-radius: 1.25rem;
+  box-shadow: 0 10px 30px rgba(219, 39, 119, 0.12);
+  margin-top: 2rem !important;
+  padding: 1.5rem !important;
+}
